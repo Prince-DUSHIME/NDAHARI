@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NDAHARI — Smart Geo-Fenced Employee Attendance System | Huye, Rwanda</title>
+  <meta name="description" content="NDAHARI is a smart employee presence & attendance verification system for Rwandan SMEs, Schools, NGOs & Construction sites using geo-fencing and time-based check-ins.">
+  <meta name="keywords" content="NDAHARI, attendance system Rwanda, geofencing attendance app Huye, employee presence tracker, HR software Rwanda, Prince Dushime">
+
+  <!-- Lucide Icon Font CDN for Crisp SaaS Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       NAVIGATION BAR
+       ========================================== -->
+  <nav class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="brand-logo">
+        <img src="assets/logo.svg" alt="NDAHARI Logo" class="logo-img">
+        <div class="logo-text-group">
+          <span class="brand-name">NDAHARI</span>
+          <span class="brand-tagline">Tracking Presence, Boosting Productivity</span>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#simulator">Live Geofence Demo</a></li>
+        <li><a href="#dashboard">Dashboard Preview</a></li>
+        <li><a href="#pricing">Pricing & ROI</a></li>
+        <li><a href="#proposal">Business Proposal</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="https://wa.me/250738875560?text=Hello%20NDAHARI!%20I%20want%20to%20inquire%20about%20a%20free%20trial." target="_blank" class="btn btn-whatsapp btn-sm">
+          <i data-lucide="message-circle"></i> WhatsApp Demo
+        </a>
+        <button class="btn btn-primary btn-sm open-trial-modal" data-plan="Free Trial">
+          <i data-lucide="sparkles"></i> 3-Day Free Trial
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="badge-pill">
+          <span class="badge-pulse"></span>
+          <span>RWANDA'S #1 GEOFENCED ATTENDANCE PLATFORM</span>
+        </div>
+        <h1 class="hero-title">
+          Tracking Presence, <br>
+          <span class="text-gradient">Boosting Productivity.</span>
+        </h1>
+        <p class="hero-description">
+          Stop buddy punching and time theft. NDAHARI uses mobile GPS geo-fencing to ensure your staff only check in when physically present inside authorized work site radiuses — built for Rwandan SMEs, Schools, NGOs, and Project Sites.
+        </p>
+
+        <div class="hero-ctas">
+          <button class="btn btn-primary open-trial-modal" data-plan="Free Trial">
+            <i data-lucide="play-circle"></i> Start 3-Day Free Trial (0 RWF)
+          </button>
+          <a href="#simulator" class="btn btn-secondary">
+            <i data-lucide="target"></i> Test Interactive Geofence
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h4>100%</h4>
+            <p>Anti-Buddy Punching</p>
+          </div>
+          <div class="stat-item">
+            <h4>&lt; 50m</h4>
+            <p>GPS Radius Accuracy</p>
+          </div>
+          <div class="stat-item">
+            <h4>0 RWF</h4>
+            <p>Hardware Investment</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual Card -->
+      <div class="hero-visual-card">
+        <img src="assets/hero_dashboard.png" alt="NDAHARI Real-time Admin Dashboard Mockup">
+        <div class="live-badge-float">
+          <div class="live-badge-icon">
+            <i data-lucide="shield-check"></i>
+          </div>
+          <div>
+            <div style="font-weight:700; font-size:0.9rem; color:#fff;">Live GPS Radius Enforcement</div>
+            <div style="font-size:0.75rem; color:var(--primary-emerald);">Site: Huye Main Campus (Radius: 150m)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       TRUSTED SECTORS BANNER
+       ========================================== -->
+  <div class="trust-banner">
+    <div class="container">
+      <div class="trust-title">Built Specially for Rwandan Workplace Environments</div>
+      <div class="trust-chips">
+        <div class="trust-chip"><i data-lucide="store" class="text-emerald"></i> SMEs & Retail Chains</div>
+        <div class="trust-chip"><i data-lucide="graduation-cap" class="text-emerald"></i> Primary & Secondary Schools</div>
+        <div class="trust-chip"><i data-lucide="heart-handshake" class="text-emerald"></i> NGO Field Programmes</div>
+        <div class="trust-chip"><i data-lucide="hard-hat" class="text-emerald"></i> Construction & Multi-Sites</div>
+        <div class="trust-chip"><i data-lucide="building-2" class="text-emerald"></i> District & Government Offices</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       THE PROBLEM & SOLUTION SECTION
+       ========================================== -->
+  <section class="section" id="features">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Why NDAHARI?</div>
+        <h2 class="section-title">Eliminate Paper Registers &amp; Unverified Check-Ins</h2>
+        <p class="section-desc">
+          Many organizations in Rwanda still rely on paper logbooks or verbal updates that cannot confirm where an employee actually was. NDAHARI solves time theft without requiring expensive biometric machines.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="map-pin-off"></i></div>
+          <h3 class="feature-title">Stop Buddy Punching</h3>
+          <p class="feature-desc">
+            An employee cannot check in for an absent colleague. Check-ins are locked strictly to the smartphone's verified GPS location inside the pre-set site radius.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="clock"></i></div>
+          <h3 class="feature-title">Flexible Check-In Intervals</h3>
+          <p class="feature-desc">
+            Configure check-ins to match your operational schedule — hourly for shift-based roles, daily for office staff, or custom intervals for project field teams.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="wifi-off"></i></div>
+          <h3 class="feature-title">Offline Caching for Field Sites</h3>
+          <p class="feature-desc">
+            Working on a rural construction site or field project with weak signal? Check-ins are recorded locally with encrypted timestamping and auto-sync when back online.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       INTERACTIVE GEOFENCE MAP SIMULATOR
+       ========================================== -->
+  <section class="section" id="simulator" style="background: rgba(16, 22, 34, 0.4);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Interactive Demo</div>
+        <h2 class="section-title">Test the NDAHARI Geofence Simulator</h2>
+        <p class="section-desc">
+          Click anywhere inside or outside the dashed green radius circle on the map below to test how NDAHARI approves or denies employee check-ins in real time!
+        </p>
+      </div>
+
+      <div class="simulator-container">
+        <div class="sim-grid">
+          <!-- Interactive Map Viewport -->
+          <div class="map-viewport" id="mapViewport">
+            <div class="map-bg-grid"></div>
+            
+            <!-- Site Center Marker -->
+            <div class="site-center-pin" title="Work Site Center (Huye Branch)"></div>
+            
+            <!-- Geofence Radius Circle -->
+            <div class="geofence-circle" id="geofenceCircle">
+              <span style="font-size:0.75rem; color:var(--primary-emerald); font-weight:700; position:absolute; top:8px;">Authorized Radius</span>
+            </div>
+
+            <!-- Movable Employee Pin -->
+            <div class="employee-marker" id="employeeMarker" title="Employee Mobile GPS">
+              <i data-lucide="user-check" style="color:inherit; font-size:1.2rem;"></i>
+            </div>
+          </div>
+
+          <!-- Controls & Status Panel -->
+          <div class="sim-controls">
+            <div class="sim-status-box">
+              <div id="simStatusBadge" class="status-badge status-approved">
+                <i data-lucide="check-circle"></i> INSIDE GEOFENCE
+              </div>
+              <p id="simStatusMessage" style="font-size:0.9rem; color:var(--text-muted);">
+                GPS location matches authorized site radius. Check-in permitted.
+              </p>
+              <div style="margin-top:1rem; display:flex; justify-content:space-between; font-size:0.85rem;">
+                <span style="color:var(--text-subtle);">Distance from Site Center:</span>
+                <strong id="simDistanceValue" style="color:#fff;">35m</strong>
+              </div>
+            </div>
+
+            <div class="radius-slider-group">
+              <label for="radiusSlider">
+                <span>Set Geofence Radius (Meters)</span>
+                <span id="radiusValue" style="color:var(--primary-emerald);">150m</span>
+              </label>
+              <input type="range" id="radiusSlider" min="50" max="300" value="150" class="range-input">
+            </div>
+
+            <button id="simCheckinBtn" class="btn btn-primary btn-sm">
+              <i data-lucide="check"></i> Submit Verified Check-in
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       DASHBOARD & MOBILE EXPERIENCE
+       ========================================== -->
+  <section class="section" id="dashboard">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Real-Time Control</div>
+        <h2 class="section-title">Employer Dashboard &amp; Mobile App Preview</h2>
+        <p class="section-desc">
+          Employers monitor live attendance from their laptop while employees use a 1-tap mobile app on their smartphones.
+        </p>
+      </div>
+
+      <div class="grid-2">
+        <!-- Dashboard Card -->
+        <div class="dashboard-preview-card">
+          <div class="dash-header">
+            <div class="dash-nav-tabs">
+              <button class="dash-tab active" data-target="liveFeedView"><i data-lucide="activity"></i> Live Attendance Feed</button>
+              <button class="dash-tab" data-target="reportsView"><i data-lucide="file-spreadsheet"></i> Payroll Reports</button>
+            </div>
+            <span class="badge-pill" style="margin:0; padding:0.2rem 0.6rem; font-size:0.75rem;">
+              <span class="badge-pulse"></span> LIVE SERVER
+            </span>
+          </div>
+
+          <div class="dash-body">
+            <div id="liveFeedView" class="dash-view">
+              <table class="attendance-table">
+                <thead>
+                  <tr>
+                    <th>Employee</th>
+                    <th>Site Location</th>
+                    <th>Time</th>
+                    <th>GPS Verification</th>
+                  </tr>
+                </thead>
+                <tbody id="liveFeedTableBody">
+                  <!-- JS Populated Feed Items -->
+                </tbody>
+              </table>
+            </div>
+
+            <div id="reportsView" class="dash-view" style="display:none; text-align:center; padding:2rem 1rem;">
+              <i data-lucide="file-text" style="font-size:3rem; color:var(--primary-emerald); margin-bottom:1rem;"></i>
+              <h3>Exportable Monthly Payroll Reports</h3>
+              <p style="color:var(--text-muted); font-size:0.9rem; margin-bottom:1.5rem;">
+                Download pre-calculated attendance summaries formatted for direct import into your accounting or payroll workflow (CSV / Excel / PDF).
+              </p>
+              <button class="btn btn-secondary btn-sm" onclick="showToast('Exporting Payroll Attendance CSV Report...', 'success')">
+                <i data-lucide="download"></i> Download Sample CSV Report
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile App Card -->
+        <div class="feature-card" style="display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center;">
+          <div style="max-width:320px; width:100%; border:2px solid var(--border-glass-glow); border-radius:var(--radius-lg); padding:1.5rem; background:var(--bg-dark); box-shadow:var(--shadow-glow);">
+            <div style="font-size:0.8rem; color:var(--text-subtle); margin-bottom:1rem; display:flex; justify-content:space-between; align-items:center;">
+              <span><i data-lucide="smartphone"></i> NDAHARI App</span>
+              <span style="color:var(--primary-emerald);" id="offlineCacheBadge"><i data-lucide="wifi"></i> Online</span>
+            </div>
+            
+            <img src="assets/mobile_app.png" alt="Mobile App UI" style="width:100%; border-radius:var(--radius-md); margin-bottom:1.2rem;">
+
+            <div id="mobileStatusText" style="font-size:0.85rem; color:var(--text-muted); margin-bottom:1rem; min-height:36px;">
+              Ready to clock in for shift at Huye Head Office.
+            </div>
+
+            <button id="mobileCheckinBtn" class="btn btn-primary" style="width:100%;">
+              <i data-lucide="fingerprint"></i> 1-Tap Clock-In
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PRICING TIERS & ROI CALCULATOR
+       ========================================== -->
+  <section class="section" id="pricing">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Affordable SaaS Subscription</div>
+        <h2 class="section-title">Transparent Pricing in Rwandan Francs (RWF)</h2>
+        <p class="section-desc">
+          No hardware to buy. Pick a plan that fits your organization size. All plans include full setup support and software updates.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Free Trial -->
+        <div class="pricing-card">
+          <h3 class="plan-name">Free Trial</h3>
+          <p class="plan-desc">Full evaluation access for new organizations.</p>
+          <div class="plan-price">0 <span class="plan-currency">RWF</span></div>
+          <div style="font-size:0.8rem; color:var(--primary-emerald); font-weight:700;">3 Days Evaluation</div>
+          <ul class="plan-features">
+            <li><i data-lucide="check"></i> Up to 10 Employees</li>
+            <li><i data-lucide="check"></i> 1 Work Site</li>
+            <li><i data-lucide="check"></i> Core Geofence Check-in</li>
+            <li><i data-lucide="check"></i> Live Dashboard Preview</li>
+          </ul>
+          <button class="btn btn-secondary open-trial-modal" data-plan="Free Trial">Start Free Trial</button>
+        </div>
+
+        <!-- Basic Plan -->
+        <div class="pricing-card">
+          <h3 class="plan-name">Basic Plan</h3>
+          <p class="plan-desc">Perfect entry point for small single-office businesses.</p>
+          <div class="plan-price">25,000 <span class="plan-currency">RWF/mo</span></div>
+          <div style="font-size:0.8rem; color:var(--text-subtle);">Billed Monthly</div>
+          <ul class="plan-features">
+            <li><i data-lucide="check"></i> Up to 20 Employees</li>
+            <li><i data-lucide="check"></i> 1 Work Site</li>
+            <li><i data-lucide="check"></i> Daily & Weekly Reports</li>
+            <li><i data-lucide="check"></i> WhatsApp Support</li>
+          </ul>
+          <button class="btn btn-secondary open-trial-modal" data-plan="Basic Plan (25,000 RWF)">Choose Basic</button>
+        </div>
+
+        <!-- Standard Plan (Featured) -->
+        <div class="pricing-card featured">
+          <div class="featured-badge">MOST POPULAR</div>
+          <h3 class="plan-name">Standard Plan</h3>
+          <p class="plan-desc">Fits growing SMEs, schools, and NGOs with multiple sites.</p>
+          <div class="plan-price">60,000 <span class="plan-currency">RWF/mo</span></div>
+          <div style="font-size:0.8rem; color:var(--primary-emerald); font-weight:700;">Best Value for SMEs</div>
+          <ul class="plan-features">
+            <li><i data-lucide="check"></i> Up to 80 Employees</li>
+            <li><i data-lucide="check"></i> Up to 5 Work Sites</li>
+            <li><i data-lucide="check"></i> Custom Check-in Intervals</li>
+            <li><i data-lucide="check"></i> Real-time Dashboard</li>
+            <li><i data-lucide="check"></i> Exportable Monthly Reports</li>
+          </ul>
+          <button class="btn btn-primary open-trial-modal" data-plan="Standard Plan (60,000 RWF)">Choose Standard</button>
+        </div>
+
+        <!-- Premium Plan -->
+        <div class="pricing-card">
+          <h3 class="plan-name">Premium Plan</h3>
+          <p class="plan-desc">Built for large contractors, NGOs & government offices.</p>
+          <div class="plan-price">120,000 <span class="plan-currency">RWF/mo</span></div>
+          <div style="font-size:0.8rem; color:var(--text-subtle);">Billed Monthly</div>
+          <ul class="plan-features">
+            <li><i data-lucide="check"></i> Unlimited Employees</li>
+            <li><i data-lucide="check"></i> Unlimited Work Sites</li>
+            <li><i data-lucide="check"></i> Advanced Analytics & Payroll Export</li>
+            <li><i data-lucide="check"></i> Priority Phone & WhatsApp Support</li>
+          </ul>
+          <button class="btn btn-secondary open-trial-modal" data-plan="Premium Plan (120,000 RWF)">Choose Premium</button>
+        </div>
+      </div>
+
+      <!-- ROI Calculator Box -->
+      <div class="roi-card">
+        <div style="text-align:center; margin-bottom:2rem;">
+          <h3 style="font-size:1.6rem; color:#fff;">Interactive ROI &amp; Time-Theft Calculator</h3>
+          <p style="color:var(--text-muted); font-size:0.95rem;">
+            Calculate how much money your organization loses every month to unverified presence or late check-ins.
+          </p>
+        </div>
+
+        <div class="roi-inputs">
+          <div class="input-group">
+            <label for="roiStaffCount">Number of Employees</label>
+            <input type="number" id="roiStaffCount" value="25" class="form-control">
+          </div>
+          <div class="input-group">
+            <label for="roiHourlyWage">Avg. Hourly Wage (RWF)</label>
+            <input type="number" id="roiHourlyWage" value="1200" class="form-control">
+          </div>
+          <div class="input-group">
+            <label for="roiLostMins">Est. Lost Mins/Staff/Day</label>
+            <input type="number" id="roiLostMins" value="25" class="form-control">
+          </div>
+        </div>
+
+        <div class="roi-results-box">
+          <div>
+            <div style="font-size:0.8rem; text-transform:uppercase; color:var(--text-subtle);">Est. Monthly Time Theft Loss:</div>
+            <div id="roiMonthlyLoss" style="font-size:1.6rem; font-weight:800; color:var(--accent-rose);">220,000 RWF</div>
+          </div>
+          <div style="text-align:right;">
+            <div style="font-size:0.8rem; text-transform:uppercase; color:var(--text-subtle);">Net Monthly Profit Saved with NDAHARI:</div>
+            <div id="roiNetSavings" style="font-size:1.8rem; font-weight:800; color:var(--primary-emerald);">160,000 RWF / month</div>
+            <div id="roiPlanRec" style="font-size:0.8rem; color:var(--text-muted);">Recommended: Standard Plan (60,000 RWF/mo)</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       RWANDAN PAYMENT & DELIVERY SECTION
+       ========================================== -->
+  <section class="section" style="background: rgba(16, 22, 34, 0.4);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Local Delivery & Payments</div>
+        <h2 class="section-title">Seamless Mobile Money &amp; Onboarding</h2>
+        <p class="section-desc">
+          After your 3-day free trial, subscribe effortlessly using Rwanda's most convenient payment channels.
+        </p>
+      </div>
+
+      <div class="grid-3">
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="smartphone"></i></div>
+          <h3 class="feature-title">Mobile Money Accepted</h3>
+          <p class="feature-desc">
+            Pay monthly subscriptions via <strong>MTN MoMo</strong> or <strong>Airtel Money</strong>. Instant SMS / WhatsApp confirmation.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="landmark"></i></div>
+          <h3 class="feature-title">Bank Transfer & Tax Invoices</h3>
+          <p class="feature-desc">
+            For larger institutions, schools, and NGOs requiring official invoices and bank transfers for accounting.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon"><i data-lucide="zap"></i></div>
+          <h3 class="feature-title">Instant Digital Delivery</h3>
+          <p class="feature-desc">
+            Get instant download links for the employee mobile APK / Play Store listing and administrator credentials on payment confirmation.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       BUSINESS PROPOSAL & ACADEMIC SHOWCASE
+       ========================================== -->
+  <section class="section" id="proposal">
+    <div class="container">
+      <div class="proposal-box">
+        <div class="section-header" style="margin-bottom:2rem;">
+          <div class="section-subtitle">Academic &amp; Business Identification</div>
+          <h2 class="section-title">E-Business Practical Exercise Proposal</h2>
+          <p class="section-desc">
+            Designed and developed as a practical online business launch project at the University of Rwanda — Huye Campus.
+          </p>
+        </div>
+
+        <div class="proposal-meta-grid">
+          <div class="meta-item">
+            <h5>Project Name</h5>
+            <p>NDAHARI</p>
+          </div>
+          <div class="meta-item">
+            <h5>Business Owner</h5>
+            <p>Prince DUSHIME</p>
+          </div>
+          <div class="meta-item">
+            <h5>Programme &amp; Year</h5>
+            <p>BIT, Year 3 (UR Huye)</p>
+          </div>
+          <div class="meta-item">
+            <h5>Direct Contact</h5>
+            <p>+250 738 875 560</p>
+          </div>
+        </div>
+
+        <div class="grid-2">
+          <div>
+            <h4 style="font-size:1.2rem; margin-bottom:1rem; color:var(--primary-emerald);">
+              <i data-lucide="trending-up"></i> Financial Model (Month 3 Projection)
+            </h4>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:0.6rem; color:var(--text-muted); font-size:0.9rem;">
+              <li><strong>Initial Startup Cost:</strong> 1,200,000 RWF</li>
+              <li><strong>Monthly Operating Expenses:</strong> 125,000 RWF</li>
+              <li><strong>Expected Revenue (11 Paying Clients):</strong> 510,000 RWF</li>
+              <li><strong>Estimated Net Monthly Profit:</strong> <span class="text-emerald" style="font-weight:800;">385,000 RWF</span></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 style="font-size:1.2rem; margin-bottom:1rem; color:var(--primary-emerald);">
+              <i data-lucide="shield-alert"></i> Key Risks &amp; Mitigations
+            </h4>
+            <ul style="list-style:none; display:flex; flex-direction:column; gap:0.6rem; color:var(--text-muted); font-size:0.9rem;">
+              <li><strong>Digital Literacy:</strong> Mitigated with 1-tap app design & hands-on onboarding.</li>
+              <li><strong>Weak Signal Areas:</strong> Solved via offline GPS check-in caching.</li>
+              <li><strong>Foreign Competitors:</strong> Competes on affordable local currency pricing & Kinyarwanda support.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTACT & FREE TRIAL MODAL
+       ========================================== -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-subtitle">Get Started Today</div>
+        <h2 class="section-title">Transform Attendance Verification in Your Organization</h2>
+        <p class="section-desc">
+          Reach Prince DUSHIME directly via WhatsApp or fill out the free trial request form below.
+        </p>
+      </div>
+
+      <div style="text-align:center; display:flex; justify-content:center; gap:1.5rem; flex-wrap:wrap;">
+        <a href="https://wa.me/250738875560?text=Hello%20Prince!%20I%20saw%20the%20NDAHARI%20website%20and%20would%20like%20to%20test%20the%20system." target="_blank" class="btn btn-whatsapp" style="font-size:1.1rem; padding:1rem 2rem;">
+          <i data-lucide="message-square"></i> Chat on WhatsApp (+250 738 875 560)
+        </a>
+        <button class="btn btn-primary open-trial-modal" data-plan="Free Trial" style="font-size:1.1rem; padding:1rem 2rem;">
+          <i data-lucide="file-plus"></i> Request 3-Day Free Trial
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FREE TRIAL MODAL DIALOG
+       ========================================== -->
+  <div class="modal-overlay" id="trialModalOverlay">
+    <div class="modal-content">
+      <button class="modal-close" id="modalCloseBtn">&times;</button>
+      
+      <div style="text-align:center; margin-bottom:1.5rem;">
+        <img src="assets/logo.svg" alt="NDAHARI" style="width:50px; margin-bottom:0.5rem;">
+        <h3 style="font-size:1.4rem;">Start Your 3-Day Free Trial</h3>
+        <p style="font-size:0.85rem; color:var(--text-muted);">No credit card required. Evaluated on 10 staff &amp; 1 site.</p>
+      </div>
+
+      <form id="trialForm">
+        <div style="margin-bottom:1rem;">
+          <label style="display:block; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.3rem;">Selected Plan</label>
+          <input type="text" id="modalSelectedPlan" class="form-control" readonly style="background:rgba(255,255,255,0.08);">
+        </div>
+
+        <div style="margin-bottom:1rem;">
+          <label style="display:block; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.3rem;">Organization Name *</label>
+          <input type="text" id="modalOrgName" class="form-control" placeholder="e.g. Huye Pharmacy Ltd / UR School" required>
+        </div>
+
+        <div style="margin-bottom:1.5rem;">
+          <label style="display:block; font-size:0.85rem; color:var(--text-muted); margin-bottom:0.3rem;">Phone Number (WhatsApp) *</label>
+          <input type="tel" id="modalPhone" class="form-control" placeholder="+250 78X XXX XXX" required>
+        </div>
+
+        <div style="display:flex; flex-direction:column; gap:0.8rem;">
+          <button type="submit" class="btn btn-primary" style="width:100%;">
+            <i data-lucide="check-circle"></i> Activate Free Trial Now
+          </button>
+          <button type="button" id="whatsappDirectBtn" class="btn btn-whatsapp" style="width:100%;">
+            <i data-lucide="message-circle"></i> Send via WhatsApp Directly
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#" class="brand-logo" style="margin-bottom:1rem;">
+            <img src="assets/logo.svg" alt="NDAHARI" class="logo-img">
+            <span class="brand-name">NDAHARI</span>
+          </a>
+          <p style="color:var(--text-muted); font-size:0.88rem; margin-bottom:1.2rem;">
+            Smart Employee Presence &amp; Geo-fenced Attendance Verification System.
+          </p>
+          <div style="color:var(--text-subtle); font-size:0.85rem;">
+            Location: Huye, Southern Province, Rwanda<br>
+            Email: princedushime@outlook.com<br>
+            Phone: +250 738 875 560
+          </div>
+        </div>
+
+        <div>
+          <h4 style="font-size:0.95rem; margin-bottom:1rem;">Navigation</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem; font-size:0.88rem; color:var(--text-muted);">
+            <li><a href="#features" style="color:inherit; text-decoration:none;">Features</a></li>
+            <li><a href="#simulator" style="color:inherit; text-decoration:none;">Geofence Demo</a></li>
+            <li><a href="#pricing" style="color:inherit; text-decoration:none;">Subscription Plans</a></li>
+            <li><a href="#proposal" style="color:inherit; text-decoration:none;">Academic Proposal</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-size:0.95rem; margin-bottom:1rem;">Target Markets</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem; font-size:0.88rem; color:var(--text-muted);">
+            <li>Small &amp; Medium Enterprises (SMEs)</li>
+            <li>Schools &amp; Institutes</li>
+            <li>NGO Field Projects</li>
+            <li>Construction Contractors</li>
+            <li>Government Sector Offices</li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 style="font-size:0.95rem; margin-bottom:1rem;">Payment Channels</h4>
+          <ul style="list-style:none; display:flex; flex-direction:column; gap:0.5rem; font-size:0.88rem; color:var(--text-muted);">
+            <li>MTN Mobile Money (MoMo)</li>
+            <li>Airtel Money</li>
+            <li>Bank Transfer</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        &copy; 2026 NDAHARI. Prepared by Prince DUSHIME (BIT Year 3, University of Rwanda — Huye Campus). All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main Application JavaScript -->
+  <script src="app.js"></script>
+  <script>
+    // Initialize Lucide Icons
+    lucide.createIcons();
+  </script>
+</body>
+</html>

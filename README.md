@@ -58,7 +58,7 @@ Built as an **E-Business Practical Exercise** Business Proposal & Digital Platfo
 
 ---
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 - **Frontend Core:** HTML5, CSS3, ES6 JavaScript (Vanilla - no heavy node build required).
 - **Styling:** Custom SaaS Design System inspired by *ringohr.com* with CSS Variables, Flexbox/Grid, Glassmorphism, and Animations.

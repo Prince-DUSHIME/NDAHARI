@@ -8,13 +8,12 @@
 
 ---
 
-## 📌 Project Overview
-
+Project Overview
 **NDAHARI** is a smart employee presence and attendance verification system built for organizations that need to confirm whether staff are actually at their assigned work site when they check in. 
 
 Built as an **E-Business Practical Exercise** Business Proposal & Digital Platform by **Prince DUSHIME** at the **University of Rwanda (Huye Campus)**.
 
-### 🏢 Academic & Business Identification
+### Academic & Business Identification
 - **Business Name:** NDAHARI
 - **Slogan:** *"Tracking Presence, Boosting Productivity."*
 - **Business Owner:** Prince DUSHIME
@@ -26,19 +25,19 @@ Built as an **E-Business Practical Exercise** Business Proposal & Digital Platfo
 
 ---
 
-## 🌟 Key Platform Features
+## Key Platform Features
 
-- 📍 **GPS Geo-Fenced Check-Ins:** Mobile app verifies employee latitude/longitude against pre-defined site radiuses (50m–500m).
-- 🛡️ **Anti-Buddy Punching:** Prevents remote check-ins or absent colleagues clocking in for one another.
-- ⏱️ **Flexible Check-In Intervals:** Configurable for shifts (hourly), office workers (daily), or project field teams (custom).
-- 📶 **Offline Check-In Caching:** Built for rural construction sites or NGO field programs with weak connectivity; check-ins auto-sync when online.
-- 📊 **Real-Time Employer Dashboard:** Monitor live staff presence, site statuses, and export payroll-ready CSV/PDF reports.
-- 🧮 **Interactive ROI & Time-Theft Calculator:** Dynamic tool for business owners to compute monthly losses in Rwandan Francs (RWF).
-- 💳 **Rwandan Mobile Money Integration:** Supports subscription billing via MTN MoMo, Airtel Money, and bank transfer.
+- **GPS Geo-Fenced Check-Ins:** Mobile app verifies employee latitude/longitude against pre-defined site radiuses (50m–500m).
+- **Anti-Buddy Punching:** Prevents remote check-ins or absent colleagues clocking in for one another.
+- **Flexible Check-In Intervals:** Configurable for shifts (hourly), office workers (daily), or project field teams (custom).
+- **Offline Check-In Caching:** Built for rural construction sites or NGO field programs with weak connectivity; check-ins auto-sync when online.
+- **Real-Time Employer Dashboard:** Monitor live staff presence, site statuses, and export payroll-ready CSV/PDF reports.
+- **Interactive ROI & Time-Theft Calculator:** Dynamic tool for business owners to compute monthly losses in Rwandan Francs (RWF).
+- **Rwandan Mobile Money Integration:** Supports subscription billing via MTN MoMo, Airtel Money, and bank transfer.
 
 ---
 
-## 🎯 Target Sectors in Rwanda
+## Target Sectors in Rwanda
 
 1. **Small & Medium Businesses (SMEs)** — Retail chains, pharmacies, restaurants, and service offices.
 2. **Schools & Vocational Institutes** — Staff presence verification across multiple buildings or campuses.
@@ -48,7 +47,7 @@ Built as an **E-Business Practical Exercise** Business Proposal & Digital Platfo
 
 ---
 
-## 💰 Subscription Pricing (RWF)
+##  Subscription Pricing (RWF)
 
 | Plan | Target Organization | Employees / Sites | Price (RWF/month) |
 | :--- | :--- | :--- | :--- |
@@ -68,7 +67,7 @@ Built as an **E-Business Practical Exercise** Business Proposal & Digital Platfo
 
 ---
 
-## 🚀 How to Run Locally
+## How to Run Locally
 
 1. Clone this repository:
    ```bash
@@ -85,7 +84,7 @@ Built as an **E-Business Practical Exercise** Business Proposal & Digital Platfo
 
 ---
 
-## 🌐 Deploying to GitHub Pages
+## Deploying to GitHub Pages
 
 1. Go to repository **Settings** on GitHub (`https://github.com/Prince-DUSHIME/NDAHARI/settings`).
 2. Navigate to **Pages** in the left sidebar.
@@ -94,6 +93,6 @@ Built as an **E-Business Practical Exercise** Business Proposal & Digital Platfo
 
 ---
 
-## 📄 License & Attribution
+## License & Attribution
 
 Developed by **Prince DUSHIME** © 2026. All rights reserved. Prepared for University of Rwanda BIT Practical Project Evaluation.
